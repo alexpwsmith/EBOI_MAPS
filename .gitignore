@@ -2,3 +2,5 @@
 Outputs/
 *.db
 *.tif
+*.xml
+*.geojson
