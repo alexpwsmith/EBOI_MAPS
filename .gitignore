@@ -1,2 +1,4 @@
 *.gpkg
 Outputs/
+*.db
+*.tif
