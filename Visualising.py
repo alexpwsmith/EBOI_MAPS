@@ -8,15 +8,15 @@ import geopandas as gpd
 
 print("impporting files for visualisation...")
 Asc = gpd.read_file(
-    "C:/Users/wgws0511/Documents/Scripts/EBOI_MAPS/Outputs/Frame/Ascending_Range_Overlap.gpkg"
+    "C:/Users/41ex5/Documents/Alex Smith/PHD/Scripts/EBOI_MAPS/Outputs/Frame/Ascending_Range_Overlap.gpkg"
 )
 
 Desc = gpd.read_file(
-    "C:/Users/wgws0511/Documents/Scripts/EBOI_MAPS/Outputs/Frame/Descending_Range_Overlap.gpkg"
+    "C:/Users/41ex5/Documents/Alex Smith/PHD/Scripts/EBOI_MAPS/Outputs/Frame/Descending_Range_Overlap.gpkg"
 )
 
 Both = gpd.read_file(
-    "C:/Users/wgws0511/Documents/Scripts/EBOI_MAPS/Outputs/Frame/Final_Overlap.gpkg"
+    "C:/Users/41ex5/Documents/Alex Smith/PHD/Scripts/EBOI_MAPS/Outputs/Frame/Final_Overlap.gpkg"
 )
 
 print("Completed!")
@@ -44,11 +44,11 @@ Both.plot(
     edgecolor = "none"
 )
 
-plt.xlabel = "Longitude"
-plt.ylabel = "Lattitude"
+plt.xlabel("Longitude")
+plt.ylabel("Lattitude")
 ###### defining region to zoom on e.g. galapagos xlim is -94 - -87 y lim is -4 - 3
 
-ax.set_xlim = (-94, -87)
-ax.set_ylim = (-4, 3)
+plt.xlim(-94, -87)
+plt.ylim(-4, 3)
 
 plt.show()
