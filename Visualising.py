@@ -22,3 +22,33 @@ Both = gpd.read_file(
 print("Completed!")
 
 
+
+
+fig, ax = plt.subplots()
+
+Asc.plot(
+    ax = ax,
+    facecolor = "red",
+    edgecolor = "none"
+)
+
+Desc.plot(
+    ax = ax, 
+    facecolor = "blue",
+    edgecolor = "none"
+)
+
+Both.plot(
+    ax=ax,
+    facecolor = "green",
+    edgecolor = "none"
+)
+
+plt.xlabel = "Longitude"
+plt.ylabel = "Lattitude"
+###### defining region to zoom on e.g. galapagos xlim is -94 - -87 y lim is -4 - 3
+
+ax.set_xlim = (-94, -87)
+ax.set_ylim = (-4, 3)
+
+plt.show()
