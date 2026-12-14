@@ -8,15 +8,15 @@ import geopandas as gpd
 
 print("impporting files for visualisation...")
 Asc = gpd.read_file(
-    "EBOI_MAPS/Outputs/Frame/Ascending_Range_Overlap.gpkg"
+    "Outputs/Frame/Ascending_Range_Overlap.gpkg"
 )
 
 Desc = gpd.read_file(
-    "EBOI_MAPS/Outputs/Frame/Descending_Range_Overlap.gpkg"
+    "Outputs/Frame/Descending_Range_Overlap.gpkg"
 )
 
 Both = gpd.read_file(
-    "EBOI_MAPS/Outputs/Frame/Final_Overlap.gpkg"
+    "Outputs/Frame/Final_Overlap.gpkg"
 )
 
 print("Completed!")
