@@ -4,3 +4,4 @@ Outputs/
 *.tif
 *.xml
 *.geojson
+.venv
