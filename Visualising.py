@@ -1,6 +1,7 @@
 # Installing libraries for visualisation
 import matplotlib.pyplot as plt
 import numpy as np
+import matplotlib.patches as mpatches
 # import pygmt
 import geopandas as gpd
 
@@ -24,7 +25,7 @@ print("Completed!")
 
 
 
-fig, ax = plt.subplots()
+fig, ax = plt.subplots(figsize = (12, 6))
 
 Asc.plot(
     ax = ax,
@@ -50,5 +51,13 @@ plt.ylabel("Lattitude")
 
 plt.xlim(-94, -87)
 plt.ylim(-4, 3)
+
+legend_handles = [
+    mpatches.Patch(color = "red", label = "Ascending"),
+    mpatches.Patch(color = "blue", label = "Descending"),
+    mpatches.Patch(color = "green", label = "Combined")
+]
+
+plt.legend(handles = legend_handles)
 
 plt.show()
