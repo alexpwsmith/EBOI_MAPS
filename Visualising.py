@@ -29,9 +29,11 @@ GVP = pd.read_csv(
 
 print("Completed!")
 
+GALAPAGOS = [-92,-89,-1.5, 0.75]
+
 fig = pygmt.Figure()
 
-fig.coast(region=[-92,-89, -1.5 , 0.75],
+fig.coast(region=[GALAPAGOS],
           shorelines=True,
           land="lightgreen",
           water="lightblue",
@@ -74,7 +76,7 @@ fig.text(
 )
 
 fig.basemap(
-    region=[-92, -89, -1.5, 0.75],
+    region=[GALAPAGOS],
     projection="M10c",
     frame=Frame(
         axes="WSrt",
